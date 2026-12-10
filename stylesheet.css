@@ -630,3 +630,8 @@ h2 {
   .affil-logos img { height: 28px; }
   .affil-logos img[src$="eth.png"] { height: 18px; }
 }
+
+.paper-links {
+  margin-top: 4px;
+  font-size: 14px;
+}
